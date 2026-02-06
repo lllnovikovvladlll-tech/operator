@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f8f528;
+    background-color: #0ed618;
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -52,13 +52,13 @@ input[type="text"] {
 
 input[type="text"]:focus {
     outline: none;
-    border-color: #f8f528;
+    border-color: #0ed618;
 }
 
 button {
     width: 100%;
     padding: 12px;
-    background-color: #f8f528;
+    background-color: #0ed618;
     color: rgb(0, 0, 0);
     border: none;
     border-radius: 8px;
@@ -82,7 +82,7 @@ button:active {
     padding: 15px;
     background: #f8f9fa;
     border-radius: 8px;
-    border-left: 4px solid #f8f528;
+    border-left: 4px solid #0ed618;;
     min-height: 50px;
     display: none;
 }
